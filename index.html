@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#172c2e" />
+    <title>芦湾 · Lure Lab 路亚实验室</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-DpAP__CS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-sgdxbe5A.css">
+  </head>
+  <body data-phase="ready">
+    <canvas id="lake" tabindex="-1" aria-label="芦湾栈桥第一人称视角"></canvas>
+    <div id="aim" aria-hidden="true"></div>
+    <div id="landing" hidden></div>
+    <div id="lesson" hidden></div>
+    <div id="cast" hidden></div>
+    <div id="rig" hidden></div>
+    <dialog id="book" aria-labelledby="book-title">
+      <div class="bar"><h2 id="book-title">逐竿对照</h2><button id="back">返回湖岸 · Tab</button></div>
+      <div class="routes">
+        <div><b>A　芦苇缺口</b>左 22° · 15 米<br>波趴收至 12 米，轻抽，停半拍。</div>
+        <div><b>B　倒木外沿</b>右 24° · 22 米<br>小 T 尾沉 3 秒匀收。试投 19 米等落口。</div>
+        <div><b>C　碎石坡</b>正前 · 27 米<br>先搜表层，再试下沉。N 切换鱼情。</div>
+      </div>
+      <p>待抛按 1 / 2 换饵，Q 或滚轮切速，H 辅助。线走先短收，竿尖压下按 F。外冲松，回头收。</p>
+      <div id="entries"></div>
+      <small>最近 10 竿 · 深度取最接近鱼时的值。再投恢复起始设置，自己蓄力和操饵，标记为对照练习。</small>
+    </dialog>
+    <main id="menu">
+      <header>
+        <svg
+          viewBox="0 0 64 34"
+          width="52"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        >
+          <path d="M6 21h51M12 26h17m6 0h12M23 31h14M19 16a12 12 0 0 1 24 0M1 11l10 5m50-9-11 8" />
+        </svg>
+        LURE LAB <span>路亚实验室</span>
+      </header>
+      <div class="intro">
+        <p class="time">清晨 <i></i> 栈桥</p>
+        <h1 id="title">芦湾</h1>
+        <div class="modes"><button id="enter" type="button">
+          <span>自由作钓</span>
+          <svg
+            viewBox="0 0 30 16"
+            width="28"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <path d="M0 8h28m-8-7 8 7-8 7" />
+          </svg>
+        </button>
+        <button id="practice">练习第一竿</button></div>
+        <p class="keys">1 / 2 换饵　Q 切速　Tab 路线与记录　<b>·</b> 鼠标或方向键转头 <b>·</b> 左键蓄力，松开抛出 <b>·</b> R 取消或快收 <b>·</b> H 辅助 <b>·</b> Esc 暂停</p>
+      </div>
+    </main>
+    <p id="hint" role="status" hidden></p>
+    <section id="error" role="alert" hidden>
+      <h1>无法显示湖面</h1>
+      <p>芦湾需要 WebGL 2。请在桌面版 Chrome 中启用图形加速，重启浏览器后再试。</p>
+    </section>
+  </body>
+</html>
